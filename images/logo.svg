@@ -1,0 +1,6 @@
+<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(0, 0)">
+    <path fill="#F05323" d="M 20 0 h 20 v 5 h 10 v 10 h 5 v 30 h -5 v 10 h -10 v 5 h -20 v -5 h -10 v -10 h -5 v -30 h 5 v -10 h 10 v -5 z" />
+    <path d="M 38 18 C 22 10 12 25 25 35 C 38 43 45 55 30 55 C 18 55 12 45 20 40" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
